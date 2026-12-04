@@ -1,0 +1,20 @@
+{
+  "name": "django_colorfield",
+  "package": "django-colorfield",
+  "version": "1.0.0",
+  "title": "مكتبة django_colorfield — مكتبة colorfield للغة APL للغة APL",
+  "description": "مكتبة colorfield للغة APL. كلمات عربية للغة APL تلف حزمة colorfield.",
+  "entry": "django_colorfield_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-colorfield"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_colorfield"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_colorfield"
+}
