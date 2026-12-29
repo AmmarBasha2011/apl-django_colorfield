@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة django_colorfield للغة APL
 
 مكتبة colorfield للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colorfield`.
